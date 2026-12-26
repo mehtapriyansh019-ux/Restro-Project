@@ -32,9 +32,9 @@ const HeroSection = () => {
              px-6 py-3 rounded-full transition-all mt-3'>
                     Book a Table  
                 </a>
-        </Animated >
+        </Animated>
 
-        <Animated  delay={0.2} className='flex items-center justify-center md:justify-start mt-9 '>
+        <Animated delay={0.2} className='flex items-center justify-center md:justify-start mt-9 '>
             <div className='flex -space-x-3.5 pr-3 '>
                 {avatars.map((src,i)=>(
                     <img key={i} src={src} alt="guest" className="size-10 border-2 border-slate-50 rounded-full 
