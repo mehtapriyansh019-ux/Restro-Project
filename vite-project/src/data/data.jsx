@@ -168,7 +168,7 @@ export const testimonials = [
 export const faqs = [
     {
         question: "Do you offer vegetarian and vegan options?",
-        answer: "Yes, we have a dedicated selection of flavorful vegetarian and vegan options prepared with fresh ingredients. Look for the tags on our menu or ask your server."
+        answer: "We take only veg food we are against all the non-veg food , and vegan definetely a big yesss come on hop over the restaurant"
     },
     {
         question: "Can I reserve a table online?",

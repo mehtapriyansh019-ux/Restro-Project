@@ -1,24 +1,23 @@
 import React from 'react'
-import {motion} from 'framer-motion'
+import { motion } from 'framer-motion'
 
-const Animated = ({ 
-    children ,
-    delay=0,
-    y=50,
-    x=0,
-    scale=1,
-
-    className,
-    ...props
+const Animated = ({
+  children,
+  delay = 0,
+  y = 50,
+  x = 0,
+  scale = 1,
+  className,
+  ...props
 }) => {
   return (
     <motion.div
-    initial={{opacity:0,y,x,scale}}
-    whileInView={{opacity:1,y:0,x:0,scale:1}}
-    viewport={{once:true}}
-    transition={{delay:delay,type:"spring",stifness:320,damping:70,mass:1,}}
-    className={className}
-    {...props}
+      initial={{ opacity: 0, y, x, scale }}
+      whileInView={{ opacity: 1, y: 0, x: 0, scale: 1 }}
+      viewport={{ once: true }}
+      transition={{ delay: delay, type: "spring", stifness: 320, damping: 70, mass: 1, }}
+      className={className}
+      {...props}
     >
       {children}
     </motion.div>
