@@ -10,6 +10,7 @@ import Timing from './sections/Timing'
 import TestimonialSection from './sections/TestimonialSection'
 import FAQs from './sections/FAQs'
 import CTA from './sections/cta'
+import Footer from './components/Footer'
 
 
 
@@ -27,6 +28,7 @@ const App = () => {
       <TestimonialSection />
       <FAQs />
       <CTA/>
+      <Footer/>
     </>
   )
 }
