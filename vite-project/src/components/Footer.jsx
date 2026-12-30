@@ -74,8 +74,12 @@ const Footer = () => {
                     <p>© 2026. All Right Reserved.</p>
                     <p>Designed by Priyansh Mehta</p>
                 </div>
+            </div >
+            {/* WaterMark Logo  backdrop  */}
+            <div className='absolute inset-0 text-center select-none -z-1 pointer-events-none'>
+                <span className='text-[300px] tracking-wide font-urbanist font-semibold text-zinc-100/70'>Restro
+                </span>
             </div>
-
         </footer>
     )
 }

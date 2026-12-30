@@ -38,7 +38,7 @@ export const dishes = [
     {
         id: "04",
         img: "/assets/dish4.png",
-        title: "Spaghetti & Meatballs",
+        title: "Cheese corn balls",
         price: "$23"
     },
     {
@@ -50,19 +50,19 @@ export const dishes = [
     {
         id: "06",
         img: "/assets/dish6.png",
-        title: "Grilled Atlantic Salmon",
+        title: "Afghani Chaap",
         price: "$29"
     },
     {
         id: "07",
         img: "/assets/dish7.png",
-        title: "Grilled Ribeye Steak",
+        title: "Soya Chaap",
         price: "$39"
     },
     {
         id: "08",
         img: "/assets/dish8.png",
-        title: "Seafood Linguine",
+        title: "Special Noodles",
         price: "$29"
     }
 ];
