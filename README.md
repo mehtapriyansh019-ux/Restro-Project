@@ -13,8 +13,7 @@ A modern, responsive restaurant landing page built to showcase fresh ingredients
 
 - **Framework**: React (JSX)
 - **Styling**: Tailwind CSS
-- **Icons**: Lucide React (`ArrowRight`)
-- **Typography**: Urbanist
+- **Icons**: Lucide React
 
 ## 📁 Project Structure
 
@@ -34,7 +33,7 @@ A modern, responsive restaurant landing page built to showcase fresh ingredients
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/restro.git
+   git clone https://github.com/mehtapriyansh019-ux/restro.git
    cd restro
    ```
 
